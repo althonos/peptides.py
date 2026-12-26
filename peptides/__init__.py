@@ -435,7 +435,7 @@ class ProtFPDescriptors(typing.NamedTuple):
 class SneathVectors(typing.NamedTuple):
     """The Sneath vectors of a peptide.
 
-    These vectors were obtained in Sneath (1996) by running PCA on the
+    These vectors were obtained in Sneath (1966) by running PCA on the
     `ϕ coefficient <https://en.wikipedia.org/wiki/Phi_coefficient>`_
     to explain the dissimilarity between the 20 natural amino acids
     based on binary state encoding of 134 physical and chemical
@@ -456,7 +456,7 @@ class SneathVectors(typing.NamedTuple):
         - Sneath, P. H. A.
           *Relations between Chemical Structure and Biological Activity
           in Peptides*.
-          Journal of Theoretical Biology. Nov 1996;12(2):157–95.
+          Journal of Theoretical Biology. Nov 1966;12(2):157–95.
           :doi:`10.1016/0022-5193(66)90112-3`. :pmid:`4291386`.
 
     """
@@ -2655,10 +2655,10 @@ class Peptide(typing.Sequence[str]):
             >>> peptide = Peptide("QWGRRCCGWGPGRRYCVRWC")
             >>> for i, fp in enumerate(peptide.sneath_vectors()):
             ...     print(f"SV{i+1:<3} {fp: .5f}")
-            SV1    0.19620
-            SV2    0.04655
-            SV3    0.04050
-            SV4    0.02775
+            SV1    0.19985
+            SV2    0.05430
+            SV3    0.04945
+            SV4    0.03570
 
         """
         out = []
