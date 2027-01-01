@@ -6,10 +6,14 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 
 ## [Unreleased]
-[Unreleased]: https://github.com/althonos/peptides.py/compare/v0.5.0...HEAD
+[Unreleased]: https://github.com/althonos/peptides.py/compare/v0.5.1...HEAD
+
+
+## [v0.5.1] - 2027-01-01
+[v0.5.1]: https://github.com/althonos/peptides.py/compare/v0.5.0...v0.5.1
 
 ### Fixed
-- Swapped values of glutamine and glutamic acid in the Sneath vectors tables.
+- Swapped values of glutamine and glutamic acid in the Sneath vectors tables (#11, by [@Nezhinskiy](https://github.com/Nezhinskiy/)).
 
 
 ## [v0.5.0] - 2025-09-04
